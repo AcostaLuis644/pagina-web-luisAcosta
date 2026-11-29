@@ -1,0 +1,94 @@
+
+<!DOCTYPE html> <!-- Indica que el documento utiliza HTML5 -->
+<html lang="es"> <!-- Establece el idioma español para la página -->
+
+<head> <!-- Abre la configuración de la página -->
+
+    <meta charset="UTF-8"> <!-- Permite utilizar tildes, eñes y otros caracteres -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Adapta la página a móviles y ordenadores -->
+    <title>Contacto - FC BARCELONA</title> <!-- Establece el título de la pestaña del navegador -->
+    <link rel="stylesheet" href="style.css"> <!-- Conecta la página con nuestra hoja de estilos CSS -->
+
+</head> <!-- Cierra la configuración de la página -->
+
+<body> <!-- Abre el contenido visible de la página -->
+
+    <!-- MENU DE NAVEGACION -->
+    <nav> <!-- Crea la barra de navegación superior -->
+
+        <h2>FC BARCELONA</h2> <!-- Muestra el nombre del club -->
+
+        <ul> <!-- Abre la lista de enlaces del menú -->
+
+            <li><a href="index.html">Inicio</a></li> <!-- Enlace para volver a la página principal -->
+            <li><a href="informacion.html">Información</a></li> <!-- Enlace a la página de información -->
+            <li><a href="contacto.html">Contacto</a></li> <!-- Enlace a la página de contacto -->
+
+        </ul> <!-- Cierra la lista de enlaces -->
+
+    </nav> <!-- Cierra la barra de navegación -->
+
+    <!-- CONTENIDO PRINCIPAL DE CONTACTO -->
+    <main class="pagina-contacto"> <!-- Abre el contenido principal y le asigna una clase para CSS -->
+
+        <h1>CONTACTA CON NOSOTROS</h1> <!-- Muestra el título principal de la página -->
+
+        <p class="introduccion"> <!-- Abre el texto de introducción del formulario -->
+            Estamos encantados de ayudarte. <!-- Presenta el formulario al visitante -->
+            Completa los siguientes campos para ponerte en contacto con FC Barcelona. <!-- Explica qué debe hacer el visitante -->
+        </p> <!-- Cierra el texto de introducción -->
+
+        <!-- FORMULARIO DE CONTACTO -->
+        <form action="#" method="post"> <!-- Abre el formulario e indica el método de envío -->
+
+            <!-- CAMPO PARA EL NOMBRE -->
+            <label for="nombre">Nombre:</label> <!-- Muestra el nombre del campo -->
+            <input type="text" id="nombre" name="nombre" required> <!-- Permite escribir el nombre y exige rellenarlo -->
+
+            <!-- CAMPO PARA EL CORREO ELECTRONICO -->
+            <label for="email">Correo electrónico:</label> <!-- Muestra el nombre del campo -->
+            <input type="email" id="email" name="email" required> <!-- Permite escribir un correo y comprueba su formato -->
+
+            <!-- CAMPO PARA EL TELEFONO -->
+            <label for="telefono">Teléfono:</label> <!-- Muestra el nombre del campo -->
+            <input type="tel" id="telefono" name="telefono"> <!-- Permite escribir un número de teléfono -->
+
+            <!-- LISTA DESPLEGABLE CON EL MOTIVO DEL CONTACTO -->
+            <label for="motivo">Motivo de contacto:</label> <!-- Indica qué debe seleccionar el visitante -->
+
+            <select id="motivo" name="motivo" required> <!-- Crea una lista desplegable y exige elegir una opción -->
+
+                <option value="" selected disabled>Selecciona un motivo</option> <!-- Muestra una indicación inicial -->
+                <option value="informacion">Solicitud de información</option> <!-- Opción para solicitar información -->
+                <option value="sugerencia">Pruebas para jugadores</option> <!-- Opción para consultar las pruebas -->
+                <option value="reclamo">Inscripción</option> <!-- Opción para consultar la inscripción -->
+
+            </select> <!-- Cierra la lista desplegable -->
+
+            <!-- OPCIONES DE SELECCION CON RADIO -->
+            <p class="texto-radio">¿Cómo prefieres que te contactemos?</p> <!-- Presenta la pregunta de selección -->
+
+            <div class="opciones-radio"> <!-- Agrupa las opciones de respuesta -->
+
+                <input type="radio" id="contacto-email" name="preferencia" value="email" required> <!-- Crea la opción de contacto por correo -->
+                <label for="contacto-email">Correo electrónico</label> <!-- Muestra el texto de la primera opción -->
+
+                <input type="radio" id="contacto-telefono" name="preferencia" value="telefono"> <!-- Crea la opción de contacto por teléfono -->
+                <label for="contacto-telefono">Teléfono</label> <!-- Muestra el texto de la segunda opción -->
+
+            </div> <!-- Cierra el grupo de opciones -->
+
+            <!-- CAMPO PARA ESCRIBIR UN MENSAJE -->
+            <label for="mensaje">Mensaje:</label> <!-- Muestra el nombre del campo de mensaje -->
+            <textarea id="mensaje" name="mensaje" rows="5" required></textarea> <!-- Permite escribir un mensaje y exige rellenarlo -->
+
+            <!-- BOTON PARA ENVIAR EL FORMULARIO -->
+            <button type="submit">ENVIAR MENSAJE</button> <!-- Crea el botón para enviar el formulario -->
+
+        </form> <!-- Cierra el formulario -->
+
+    </main> <!-- Cierra el contenido principal -->
+
+</body> <!-- Cierra el contenido visible de la página -->
+
+</html> <!-- Cierra el documento HTML -->

@@ -1,0 +1,314 @@
+
+/* ESTILOS GENERALES DE TODA LA PAGINA */
+
+
+/* Seleccionamos el cuerpo completo de la página */
+body {
+  
+    font-family: Arial, sans-serif; /* Utiliza la letra Arial en toda la página */
+    margin: 0; /* Elimina los márgenes exteriores del navegador */
+    padding: 0; /* Elimina los espacios interiores del cuerpo */
+    color: #222222; /* Establece el color general del texto en gris oscuro */
+}
+
+
+
+/* MENU DE NAVEGACION */
+
+
+/* Seleccionamos la barra superior de navegación */
+nav {
+    background-color: #102542; /* Establece el fondo azul oscuro */
+    padding: 20px 40px; /* Añade espacio interior arriba, abajo y a los lados */
+    display: flex; /* Coloca el nombre del club y el menú en una misma fila */
+    justify-content: space-between; /* Separa el nombre del club de los enlaces */
+    align-items: center; /* Centra verticalmente los elementos del menú */
+}
+
+/* Seleccionamos el nombre del club dentro del menú */
+nav h2 {
+    color: white; /* Pone el nombre del club en color blanco */
+    font-size: 30px; /* Establece el tamaño de las letras */
+    margin: 0; /* Elimina los márgenes del título */
+}
+
+/* Seleccionamos la lista de enlaces del menú */
+nav ul {
+    list-style: none; /* Elimina los puntos de la lista */
+    display: flex; /* Coloca los enlaces uno al lado del otro */
+    gap: 40px; /* Añade espacio entre los enlaces */
+    margin: 0; /* Elimina los márgenes de la lista */
+    padding: 0; /* Elimina el espacio interior de la lista */
+}
+
+/* Seleccionamos los enlaces del menú */
+nav a {
+    color: white; /* Establece el color blanco de los enlaces */
+    text-decoration: none; /* Elimina el subrayado de los enlaces */
+    font-size: 16px; /* Establece el tamaño de las letras */
+    font-weight: bold; /* Hace que las letras aparezcan en negrita */
+}
+
+/* Cambiamos el color de los enlaces al pasar el ratón */
+nav a:hover {
+    color: #64b5f6; /* Cambia el enlace a un azul más claro */
+}
+
+
+
+/* CONTENIDO PRINCIPAL */
+
+
+/* Seleccionamos la zona principal de la página */
+main {
+    width: 100%; /* Hace que ocupe todo el ancho disponible */
+    margin: 0; /* Elimina los márgenes exteriores */
+    padding: 0; /* Elimina los espacios interiores */
+    text-align: center; /* Centra el texto del contenido principal */
+}
+
+
+
+/* PORTADA CON LA FOTOGRAFIA DEL ESTADIO */
+
+
+/* Seleccionamos la portada principal */
+.portada {
+    background-image: url("img/estadio del barca.jpg"); /* Coloca la fotografía del estadio como fondo */
+    background-size: cover; /* Hace que la fotografía cubra toda la portada */
+    background-position: center; /* Centra la fotografía dentro de la portada */
+    background-repeat: no-repeat; /* Evita que la fotografía se repita */
+    height: 835px; /* Establece la altura de la portada en 835 píxeles */
+    width: 100%; /* Hace que la portada ocupe todo el ancho disponible */
+    display: flex; /* Permite organizar los elementos de la portada */
+    flex-direction: column; /* Coloca el título, el texto y el botón en vertical */
+    justify-content: center; /* Centra los elementos verticalmente */
+    align-items: center; /* Centra los elementos horizontalmente */
+    text-align: center; /* Centra las letras de los textos */
+    padding: 20px; /* Añade espacio interior alrededor del contenido */
+    box-sizing: border-box; /* Incluye el espacio interior dentro del tamaño total */
+}
+
+/* Seleccionamos el título principal de la portada */
+.portada h1 {
+    color: white; /* Establece el color blanco del título */
+    font-size: 50px; /* Establece el tamaño grande de las letras */
+    font-weight: bold; /* Hace que el título aparezca en negrita */
+    text-align: center; /* Centra el texto del título */
+    width: 100%; /* Permite que el título utilice todo el ancho disponible */
+    margin-top: 0; /* Elimina el margen superior del título */
+    margin-bottom: 25px; /* Añade espacio debajo del título */
+    text-shadow: 2px 2px 5px black; /* Añade una sombra para facilitar su lectura */
+}
+
+/* Seleccionamos el párrafo de bienvenida */
+.portada p {
+    color: white; /* Establece el color blanco del texto */
+    font-size: 20px; /* Establece el tamaño de las letras */
+    line-height: 1.3; /* Añade espacio entre las líneas del párrafo */
+    max-width: 750px; /* Evita que el texto se extienda demasiado */
+    width: 100%; /* Permite que el párrafo ocupe el ancho disponible */
+    margin: 15px auto; /* Añade espacio vertical y centra el párrafo */
+    text-align: center; /* Centra las letras del párrafo */
+    text-shadow: 1px 1px 4px black; /* Añade una sombra para mejorar la lectura */
+}
+
+/* Seleccionamos el botón de la portada */
+.portada button {
+    background-color: white; /* Establece el fondo blanco del botón */
+    color: #102542; /* Establece las letras del botón en azul oscuro */
+    padding: 14px 30px; /* Añade espacio interior al botón */
+    border: none; /* Elimina el borde del botón */
+    border-radius: 6px; /* Redondea ligeramente las esquinas */
+    font-size: 16px; /* Establece el tamaño de las letras */
+    font-weight: bold; /* Hace que el texto del botón aparezca en negrita */
+    cursor: pointer; /* Muestra una mano al pasar el ratón por encima */
+    margin-top: 15px; /* Añade espacio encima del botón */
+}
+
+/* Cambiamos el aspecto del botón al pasar el ratón */
+.portada button:hover {
+    background-color: #64b5f6; /* Cambia el fondo a azul claro */
+    color: white; /* Cambia las letras a color blanco */
+}
+
+
+
+/* PAGINA DE CONTACTO */
+
+
+/* Seleccionamos el contenido principal de contacto */
+.pagina-contacto {
+    padding: 40px 20px; /* Añade espacio alrededor del contenido */
+    text-align: center; /* Centra los textos de la página */
+}
+
+/* Seleccionamos el título principal */
+.pagina-contacto h1 {
+    color: #102542; /* Establece el color azul oscuro */
+    font-size: 32px; /* Establece el tamaño del título */
+    margin-bottom: 15px; /* Añade espacio debajo del título */
+}
+
+/* Seleccionamos el texto de introducción */
+.introduccion {
+    color: #444444; /* Establece un color gris oscuro */
+    font-size: 17px; /* Establece el tamaño del texto */
+    margin-bottom: 30px; /* Añade espacio debajo de la introducción */
+}
+
+/* Seleccionamos el formulario */
+.pagina-contacto form {
+    background-color: white; /* Establece el fondo blanco */
+    max-width: 500px; /* Limita el ancho máximo del formulario */
+    margin: 0 auto; /* Centra el formulario horizontalmente */
+    padding: 30px; /* Añade espacio interior */
+    border-radius: 8px; /* Redondea las esquinas del formulario */
+    text-align: left; /* Alinea los campos y etiquetas a la izquierda */
+    box-sizing: border-box; /* Incluye el espacio interior dentro del ancho total */
+}
+
+/* Seleccionamos las etiquetas del formulario */
+.pagina-contacto form label {
+    display: block; /* Coloca cada etiqueta en una línea */
+    color: #102542; /* Establece el color azul oscuro */
+    font-weight: bold; /* Muestra las etiquetas en negrita */
+    margin-bottom: 8px; /* Añade espacio debajo de cada etiqueta */
+}
+
+/* Seleccionamos los campos de texto y la lista desplegable */
+.pagina-contacto input[type="text"],
+.pagina-contacto input[type="email"],
+.pagina-contacto input[type="tel"],
+.pagina-contacto select,
+.pagina-contacto textarea {
+    width: 100%; /* Hace que los campos ocupen todo el ancho disponible */
+    padding: 12px; /* Añade espacio interior a los campos */
+    margin-bottom: 20px; /* Separa los campos entre sí */
+    border: 1px solid #cccccc; /* Añade un borde gris */
+    border-radius: 5px; /* Redondea ligeramente las esquinas */
+    font-size: 15px; /* Establece el tamaño del texto */
+    box-sizing: border-box; /* Evita que los campos sobrepasen el ancho */
+}
+
+/* Seleccionamos el campo donde se escribe el mensaje */
+.pagina-contacto textarea {
+    resize: vertical; /* Permite cambiar su altura */
+    font-family: Arial, sans-serif; /* Mantiene el mismo tipo de letra */
+}
+
+/* Seleccionamos la pregunta de los botones de selección */
+.texto-radio {
+    color: #102542; /* Establece el color azul oscuro */
+    font-weight: bold; /* Muestra la pregunta en negrita */
+    margin-bottom: 12px; /* Añade espacio debajo de la pregunta */
+}
+
+/* Seleccionamos el grupo de opciones de radio */
+.opciones-radio {
+    margin-bottom: 20px; /* Añade espacio debajo de las opciones */
+}
+
+/* Seleccionamos los botones de radio */
+.opciones-radio input[type="radio"] {
+    margin-right: 5px; /* Añade espacio a la derecha del botón */
+}
+
+/* Seleccionamos las etiquetas de las opciones de radio */
+.opciones-radio label {
+    display: inline; /* Coloca el texto al lado del botón */
+    margin-right: 20px; /* Separa una opción de la otra */
+    font-weight: normal; /* Muestra el texto sin negrita */
+}
+
+/* Seleccionamos el botón de envío */
+.pagina-contacto button {
+    background-color: #102542; /* Establece el fondo azul oscuro */
+    color: white; /* Establece las letras en blanco */
+    padding: 14px 25px; /* Añade espacio interior al botón */
+    border: none; /* Elimina el borde */
+    border-radius: 5px; /* Redondea las esquinas */
+    font-size: 16px; /* Establece el tamaño de las letras */
+    font-weight: bold; /* Muestra el texto en negrita */
+    cursor: pointer; /* Muestra una mano al pasar el ratón */
+}
+
+/* Cambiamos el aspecto del botón al pasar el ratón */
+.pagina-contacto button:hover {
+    background-color: #64b5f6; /* Cambia el fondo a azul claro */
+    color: white; /* Mantiene las letras en blanco */
+}
+
+
+
+/* ESTILOS DE LA PAGINA DE INFORMACION */
+
+
+/* Seleccionamos el contenido principal */
+.pagina-informacion {
+    background-color: #f2f4f8; /* Establece un fondo gris claro */
+    padding: 30px 20px; /* Añade espacio interior */
+    text-align: center; /* Centra el contenido */
+}
+
+/* Seleccionamos el título principal */
+.pagina-informacion h1 {
+    color: #102542; /* Establece el color azul oscuro */
+    font-size: 32px; /* Establece el tamaño del título */
+    margin-bottom: 30px; /* Añade espacio debajo del título */
+}
+
+/* Seleccionamos cada apartado de información */
+.pagina-informacion section {
+    background-color: white; /* Establece un fondo blanco */
+    max-width: 850px; /* Limita el ancho de cada apartado */
+    margin: 20px auto; /* Centra y separa los apartados */
+    padding: 20px; /* Añade espacio interior */
+    border-radius: 8px; /* Redondea las esquinas */
+}
+
+/* Seleccionamos los títulos de los apartados */
+.pagina-informacion h2 {
+    color: #102542; /* Establece el color azul oscuro */
+    font-size: 24px; /* Establece el tamaño de los títulos */
+}
+
+/* Seleccionamos los párrafos */
+.pagina-informacion p {
+    color: #444444; /* Establece el color gris oscuro */
+    font-size: 17px; /* Establece el tamaño del texto */
+    line-height: 1.6; /* Añade espacio entre las líneas */
+}
+
+/* Seleccionamos las listas */
+.pagina-informacion ul {
+    list-style: none; /* Elimina los puntos de las listas */
+    padding: 0; /* Elimina el espacio interior */
+}
+
+/* Seleccionamos los elementos de las listas */
+.pagina-informacion li {
+    color: #444444; /* Establece el color gris oscuro */
+    margin: 10px; /* Añade separación entre los elementos */
+}
+
+/* Seleccionamos las imágenes */
+.pagina-informacion img {
+    width: 100%; /* Hace que las imágenes ocupen el ancho disponible */
+    max-width: 600px; /* Limita el ancho máximo de las imágenes */
+    height: auto; /* Mantiene las proporciones originales */
+    border-radius: 6px; /* Redondea ligeramente las esquinas */
+}
+
+/* Seleccionamos los enlaces */
+.pagina-informacion a {
+    color: #102542; /* Establece el color azul oscuro */
+    text-decoration: none; /* Elimina el subrayado */
+    font-weight: bold; /* Muestra los enlaces en negrita */
+}
+
+/* Cambiamos el color de los enlaces al pasar el ratón */
+.pagina-informacion a:hover {
+    color: #64b5f6; /* Cambia el enlace a azul claro */
+}
+
